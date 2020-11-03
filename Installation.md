@@ -2,6 +2,14 @@
 
 ## gstreamer v1.18 part
 
+for centos
+
+```bash
+dnf install libtheora-devel libvorbis-devel wavpack-devel speex-devel libjpeg-devel libdv-devel cairo-devel  opencv-devel
+```
+
+for ubuntu
+
 ```bash
 # gstreamer
 sudo apt-get install automake unzip python3-pip
