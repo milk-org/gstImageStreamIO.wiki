@@ -18,8 +18,10 @@ sudo apt-get install libtheora-bin libtheora-dev libtheora-doc
 sudo apt-get install libvorbis-dev
 # cdparanoia
 sudo apt-get install libcdparanoia-dev alsa-base alsa-tools libasound2-dev libopus-dev libvisual-0.4-dev libpango1.0-dev
+
 # gst-plugins-good
 sudo apt-get install libwavpack-dev libspeex-dev qt libjack-sdk libjpeg-dev libdv-dev libsoup2.4-dev qtdeclarative5-dev libcairo-dev
+
 # gst-plugins-bad
 sudo apt-get install x265 x264
 ```
