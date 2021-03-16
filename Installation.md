@@ -5,7 +5,7 @@
 for centos
 
 ```bash
-dnf install libtheora-devel libvorbis-devel wavpack-devel speex-devel libjpeg-devel libdv-devel cairo-devel  opencv-devel nasm
+dnf install libtheora-devel libvorbis-devel wavpack-devel speex-devel libjpeg-devel libdv-devel cairo-devel opencv opencv-devel nasm
 ```
 
 for ubuntu
