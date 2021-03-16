@@ -74,6 +74,9 @@ aptitude install libmicrohttpd-dev libjansson-dev \
 ```bash
 git clone -b develop https://github.com/milk-org/gstImageStreamIO.git
 
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/gstreamer/lib64/pkgconfig/
+export PATH=$PATH:/opt/gstreamer/bin
+
 cd gstImageStreamIO
 mkdir build ; cd build; cmake ..; make
 
