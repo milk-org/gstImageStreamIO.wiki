@@ -5,7 +5,7 @@
 for centos
 
 ```bash
-dnf install libtheora-devel libvorbis-devel wavpack-devel speex-devel libjpeg-devel libdv-devel cairo-devel  opencv-devel
+dnf install libtheora-devel libvorbis-devel wavpack-devel speex-devel libjpeg-devel libdv-devel cairo-devel  opencv-devel nasm
 ```
 
 for ubuntu
@@ -35,7 +35,7 @@ sudo apt-get install x265 x264
 ```
 
 ```bash
-pip install meson
+pip install meson # pip install --upgrade meson if meson<0.54)
 
 git clone https://gitlab.freedesktop.org/gstreamer/gst-build.git
 cd gst-build/
